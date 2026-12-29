@@ -1,0 +1,49 @@
+# Preset: Allow Live AI Search & Citations, Block Model Training
+# Updated: 2026-12-29 | Source: https://github.com/jincove-dev/ai-crawler-robots-presets
+# Replace example.com with your canonical domain.
+
+# ── Standard Search Engines ──
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+# ── Allow Live AI Search Indexing & User-Triggered Citations ──
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# ── Block Model Training & Bulk Corpus Crawlers ──
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml
