@@ -1,0 +1,20 @@
+# Your Store Name
+
+> Concise description of your storefront, flagship product categories, shipping regions, and warranty/return policy.
+
+## Flagship Collections
+
+- [Best Sellers](https://example.com/collections/best-sellers): Highest-rated products with verified specs and live pricing.
+- [Category A](https://example.com/collections/category-a): Key specs, size/compatibility guidance, and buyer comparison table.
+- [Category B](https://example.com/collections/category-b): Core use cases and accessory compatibility.
+
+## Buyer Guides & Policies
+
+- [Sizing & Compatibility Guide](https://example.com/blogs/guides/buying-guide): Exact measurements, limits, and model recommendations.
+- [Shipping & Returns](https://example.com/policies/shipping-policy): Delivery windows, countries served, and return terms.
+- [Warranty & Support](https://example.com/pages/support): Coverage duration and claim process.
+
+## Structured Data & Feeds
+
+- Product Catalog Sitemap: https://example.com/sitemap.xml
+- Every product URL exposes live `Product`, `Offer`, and `FAQPage` JSON-LD markup.
