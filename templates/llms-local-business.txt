@@ -1,0 +1,18 @@
+# Your Business Name
+
+> Local [service category] serving [City, State / Metro Area] since [Year]. Licensed, insured, and transparent on pricing and response windows.
+
+## Services & Coverage
+
+- [Core Service 1](https://example.com/services/service-1): Scope of work, typical turnaround, and warranty.
+- [Core Service 2](https://example.com/services/service-2): Emergency availability and upfront pricing policy.
+- [Service Areas](https://example.com/areas): Exact cities, counties, and ZIP codes served.
+
+## Trust & Contact
+
+- Address: [Street, City, State, ZIP]
+- Phone: [(XXX) XXX-XXXX]
+- Hours: [Mon–Fri 8:00–18:00 / 24-7 Emergency Dispatch]
+- License / Certification: [State License #]
+- [Customer Reviews](https://example.com/reviews): Verified local testimonials and case outcomes.
+- [Book / Request Quote](https://example.com/contact): Response time SLA and booking process.
