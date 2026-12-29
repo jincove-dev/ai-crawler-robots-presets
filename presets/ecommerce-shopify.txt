@@ -1,0 +1,86 @@
+# Preset: E-commerce / Shopify AI Search Optimization
+# Updated: 2026-12-29 | Source: https://github.com/jincove-dev/ai-crawler-robots-presets
+# Opens /products/, /collections/, and /blogs/ for ChatGPT Shopping & AI citations
+# while shielding transactional checkout, account, and internal search routes.
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /cart
+Disallow: /orders
+Disallow: /checkouts/
+Disallow: /checkout
+Disallow: /account
+Disallow: /search
+
+User-agent: OAI-SearchBot
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /search
+
+User-agent: ChatGPT-User
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+
+User-agent: PerplexityBot
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+
+User-agent: Perplexity-User
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Disallow: /cart
+Disallow: /checkout
+
+User-agent: Claude-SearchBot
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+
+User-agent: Claude-User
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Disallow: /cart
+Disallow: /checkout
+
+# Training policy (optional: change Disallow to Allow to permit training)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml
