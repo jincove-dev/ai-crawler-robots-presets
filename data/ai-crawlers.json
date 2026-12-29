@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-29",
+  "crawlers": [
+    {
+      "userAgent": "OAI-SearchBot",
+      "vendor": "OpenAI",
+      "category": "search_indexing",
+      "affectsLiveCitations": true,
+      "recommendedDefault": "allow",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://platform.openai.com/docs/bots",
+      "notes": "Indexes pages for ChatGPT Search citations. Separate from GPTBot model training."
+    },
+    {
+      "userAgent": "ChatGPT-User",
+      "vendor": "OpenAI",
+      "category": "live_user_fetch",
+      "affectsLiveCitations": true,
+      "recommendedDefault": "allow",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://platform.openai.com/docs/bots",
+      "notes": "Fetches live web pages triggered directly by a user prompt inside ChatGPT."
+    },
+    {
+      "userAgent": "GPTBot",
+      "vendor": "OpenAI",
+      "category": "model_training",
+      "affectsLiveCitations": false,
+      "recommendedDefault": "policy_choice",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://platform.openai.com/docs/bots",
+      "notes": "Crawls content for OpenAI foundational model training. Blocking does not remove live Search citations."
+    },
+    {
+      "userAgent": "Claude-SearchBot",
+      "vendor": "Anthropic",
+      "category": "search_indexing",
+      "affectsLiveCitations": true,
+      "recommendedDefault": "allow",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web",
+      "notes": "Indexes pages for Claude web search results and inline citations."
+    },
+    {
+      "userAgent": "Claude-User",
+      "vendor": "Anthropic",
+      "category": "live_user_fetch",
+      "affectsLiveCitations": true,
+      "recommendedDefault": "allow",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web",
+      "notes": "Live page fetch triggered when a Claude user asks about a URL or topic."
+    },
+    {
+      "userAgent": "ClaudeBot",
+      "vendor": "Anthropic",
+      "category": "model_training",
+      "affectsLiveCitations": false,
+      "recommendedDefault": "policy_choice",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web",
+      "notes": "Crawls public pages for Anthropic model training corpus."
+    },
+    {
+      "userAgent": "PerplexityBot",
+      "vendor": "Perplexity",
+      "category": "search_indexing",
+      "affectsLiveCitations": true,
+      "recommendedDefault": "allow",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://docs.perplexity.ai/guides/bots",
+      "notes": "Indexes and ranks URLs for Perplexity answer footnotes and real-time search."
+    },
+    {
+      "userAgent": "Perplexity-User",
+      "vendor": "Perplexity",
+      "category": "live_user_fetch",
+      "affectsLiveCitations": true,
+      "recommendedDefault": "allow",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://docs.perplexity.ai/guides/bots",
+      "notes": "On-demand page retrieval triggered by user queries in Perplexity."
+    },
+    {
+      "userAgent": "Google-Extended",
+      "vendor": "Google",
+      "category": "model_training",
+      "affectsLiveCitations": false,
+      "recommendedDefault": "policy_choice",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+      "notes": "Controls Gemini training and grounding usage separately from standard Googlebot Search indexing."
+    },
+    {
+      "userAgent": "Applebot-Extended",
+      "vendor": "Apple",
+      "category": "model_training",
+      "affectsLiveCitations": false,
+      "recommendedDefault": "policy_choice",
+      "ipVerificationSupported": true,
+      "docsUrl": "https://support.apple.com/en-us/119829",
+      "notes": "Controls Apple Intelligence foundation model training separately from Applebot Search."
+    },
+    {
+      "userAgent": "CCBot",
+      "vendor": "Common Crawl",
+      "category": "common_crawl",
+      "affectsLiveCitations": false,
+      "recommendedDefault": "policy_choice",
+      "ipVerificationSupported": false,
+      "docsUrl": "https://commoncrawl.org/ccbot",
+      "notes": "Open web archive corpus commonly included in third-party LLM pre-training datasets."
+    },
+    {
+      "userAgent": "Bytespider",
+      "vendor": "ByteDance",
+      "category": "model_training",
+      "affectsLiveCitations": false,
+      "recommendedDefault": "disallow",
+      "ipVerificationSupported": false,
+      "docsUrl": "https://zhanzhang.toutiao.com/",
+      "notes": "High-volume training crawler; many sites disallow it to conserve bandwidth."
+    }
+  ]
+}
