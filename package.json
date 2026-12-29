@@ -1,0 +1,29 @@
+{
+  "name": "ai-crawler-robots-presets",
+  "version": "1.0.0",
+  "description": "Verified AI crawler robots.txt presets, 12-bot JSON registry, llms.txt templates, and zero-dependency Node CLI audit tool.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "check-ai-crawlers": "./scripts/check-ai-crawlers.mjs"
+  },
+  "scripts": {
+    "check": "node ./scripts/check-ai-crawlers.mjs",
+    "test": "node ./test/run-tests.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai-crawlers",
+    "robots-txt",
+    "llms-txt",
+    "geo",
+    "aeo",
+    "seo",
+    "oai-searchbot",
+    "claude-searchbot",
+    "perplexitybot"
+  ],
+  "homepage": "https://chatsights.com/aeo-grader"
+}
